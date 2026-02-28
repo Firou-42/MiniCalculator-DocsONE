@@ -1,0 +1,5 @@
+Калькулятор
+===========
+
+.. automodule:: calculator
+   :members:
